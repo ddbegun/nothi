@@ -1,0 +1,6 @@
+# 常见忽略文件类型
+*.log
+node_modules/
+*.tmp
+.DS_Store
+.env
